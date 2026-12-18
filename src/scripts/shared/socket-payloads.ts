@@ -15,18 +15,6 @@ export namespace Init {
   }
 }
 
-export namespace Connect {
-  export class Payload {
-    constructor() {}
-  }
-}
-
-export namespace Disconnect {
-  export class Payload {
-    constructor() {}
-  }
-}
-
 export namespace Login {
   export class EmitPayload {
     constructor(public username: string) {}

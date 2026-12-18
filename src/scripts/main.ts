@@ -39,10 +39,10 @@ function jmessage(message: string) {
 }
 
 export class WebSocketInfo {
-  public socket: SocketIOClient.Socket;
+  public socket: ClientSocket;
   private _totalOnline: number = 0;
 
-  constructor(socket: SocketIOClient.Socket) {
+  constructor(socket: ClientSocket) {
     this.socket = socket;
     this.totalOnline = 0;
   }

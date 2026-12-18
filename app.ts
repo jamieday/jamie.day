@@ -2,14 +2,14 @@ import * as path from 'path';
 import * as express from 'express';
 import { createServer } from 'http';
 import * as favicon from 'serve-favicon';
-import * as socketIO from 'socket.io';
+import { Server } from 'socket.io';
 import SocketHandler from './app-sockethandler';
 import { exec } from 'child_process';
 import config from './config';
 
 const app = express();
 const server = createServer(app);
-const io = socketIO(server);
+const io = new Server(server);
 const socketHandler = new SocketHandler(io);
 
 const port = process.env.PORT 
